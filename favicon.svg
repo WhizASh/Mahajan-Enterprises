@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#FFFFFF"/>
+  <!-- Top-left blue triangle with oval cutout -->
+  <path d="M30 12 L6 30 H30 Z" fill="#2554A3"/>
+  <ellipse cx="22.5" cy="30" rx="2.6" ry="8.5" fill="#FFFFFF"/>
+  <!-- Top-right blue triangle -->
+  <path d="M34 12 L58 30 H34 Z" fill="#1F458C"/>
+  <!-- Bottom-left green triangle -->
+  <path d="M30 52 L6 34 H30 Z" fill="#46963D"/>
+  <!-- Bottom-right green triangle -->
+  <path d="M34 52 L58 34 H34 Z" fill="#267D39"/>
+  <!-- Symmetrical oval cutouts -->
+  <ellipse cx="22.5" cy="32" rx="2.6" ry="8.5" fill="#FFFFFF"/>
+  <ellipse cx="41.5" cy="32" rx="2.6" ry="8.5" fill="#FFFFFF"/>
+</svg>
